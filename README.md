@@ -1,1 +1,0 @@
-# eurosat-land-cover-cnn
